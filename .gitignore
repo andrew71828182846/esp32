@@ -1,0 +1,22 @@
+# Build artifacts
+/build
+/sdkconfig
+/sdkconfig.old
+/partition_table
+
+# SPIFFS image (можно хранить исходники, но не .bin)
+/spiffs.bin
+
+# Eclipse
+/.settings
+/.cproject
+/.project
+
+# Logs and temp files
+/log
+*.log
+*.tmp
+*~
+
+# IDF tools
+/managed_components
