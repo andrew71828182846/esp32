@@ -1,0 +1,16 @@
+# Build output
+/build
+/sdkconfig
+/sdkconfig.old
+
+# Eclipse files
+/.settings
+/.cproject
+/.project
+
+# Logs
+/log
+
+# Temporary files
+*.tmp
+*~
